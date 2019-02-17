@@ -11,6 +11,7 @@ Pühapäeviti võimalusel 10:30-18:00 (kindlasti 16:00-18:00) Nortali kontoris.
 
 ## Materjalid
 Google drive: https://drive.google.com/drive/folders/1NVt4jPOiayZcuvSYO1ZgluZWduJeHui-?usp=sharing
+
 Prototüüp: https://antomatas.github.io/smarthive-proto/
 
 ## Timetable
