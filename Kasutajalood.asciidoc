@@ -17,8 +17,8 @@ Kasutuslood SmartHive projekti tarvis
 
 
 
-Üldised eeltingimused rakenduse kasutamiseks
-Peab olema töötav internetiga ühendatud tahvelarvuti.
+Üldised eeltingimused rakenduse kasutamiseks:
+peab olema töötav internetiga ühendatud tahvelarvuti.
 
 Kolooniate haldus
 KOL_1 Põhivoog: kasutuslugu koloonia lisamiseks
