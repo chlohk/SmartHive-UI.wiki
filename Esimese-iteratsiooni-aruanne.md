@@ -14,7 +14,7 @@
 |-------------|---------|-----------------------|
 |Anto Mätas   |190518TAF|Prototüüp, fronti struktuur, ruuter ja päringud|
 |Jaanika Raik  |179129IAIB|fronti template'id ja css|
-|Christer Lohk|164599YAGB|kõik backis e. api loomine: spring, mysql|
+|Christer Lohk|164599YAGB|kõik backis e. API loomine: spring, mysql|
 
 ## Plaan järgmiseks iteratsiooniks
 
