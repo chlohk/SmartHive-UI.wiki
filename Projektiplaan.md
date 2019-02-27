@@ -6,11 +6,11 @@
 | Christer | Pühapäev 03.03.2019, 10:30 | Teha valmis back-end tarude haldamise kohta (taru loomine, muutmine ja kustutamine). Back peab kontrollima koloonia nime unikaalsust (tõstetundetu), kolooniat ei saa kustutada kui sellega on seotud tarusid, taru numbri unikaalsuse kontroll koloonia piires |
 
 ## Osalejad
-|Nimi|Matrikkel|Telefoni nr.|E-mail                 |
-|-------------|---------|--------|-----------------------|
-|Anto Mätas   |190518TAF|5184940 |antomatas@gmail.com    |
-|Jaanika Raik  |179129IAIB|5536656|jaanikaraik@gmail.com  |
-|Christer Lohk|         |59020020|christer.lohk@gmail.com|
+|Nimi|Matrikkel|Telefoni nr.|E-mail                 |Roll ja vastutus|
+|-------------|---------|--------|-----------------------|----|
+|Anto Mätas   |190518TAF|5184940 |antomatas@gmail.com    |Prototüüp, angular|
+|Jaanika Raik  |179129IAIB|5536656|jaanikaraik@gmail.com  |API: Spring, MySQL|
+|Christer Lohk|164599YAGB|59020020|christer.lohk@gmail.com|Front'i template'id, bootstrap, css|
 
 ## Kohtumised
 Kolmapäeviti harjutustunnis 14:00-16:30 ja pärast tundi 16:30-18:00 raamatukogus.
@@ -21,7 +21,9 @@ Google drive: https://drive.google.com/drive/folders/1NVt4jPOiayZcuvSYO1ZgluZWdu
 
 Prototüüp: https://antomatas.github.io/smarthive-proto/
 
-## Timetable
+Projekti paigaldamine: https://github.com/chlohk/SmartHive-UI/blob/master/README.md
+
+## Ajagraafik
 |Nädal|Kolmapäev|Pühapäev|
 |-------------|---------|--------|
 |2            |Esimene kohtumine|Üldine projektiplaan koos|
