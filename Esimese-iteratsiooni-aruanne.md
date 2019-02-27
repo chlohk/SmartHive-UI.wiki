@@ -1,10 +1,23 @@
 # Esimese iteratsiooni aruanne
 
-### Eelnevalt seatud eesmärgid esimeseks iteratsiooniks
-   * Luua üldine projektiplaan.
-   * Valmis UI prototüüp.
-   * Üles seada Trello/GitHub Projects taskide jagamisel inimeste ja nädalate arvestuses.
+### Mis sai valmis
+   * Üldine projektiplaan.
+   * Valmis prototüübil seadete vaade.
    * Angular-Spring-MySQL ühendus kolooniatega seotud funktsionaalsuste raames toimib:
-      * Loodud vaade koos Angulari funktsionaalsusega kolooniate ja nende alla kuuluvate tarude kuvamiseks.
-      * Loodud Back-end funktsionaalsus kolooniate lisamiseks, kuvamiseks (nii ükshaaval kui ka kõiki korraga),            uuendamiseks ja kustutamiseks. Kolooniate alla kuuluvad tarud (OneToMany seosega) ning toimib tarude uuendamine 
+      * Loodud vaated kolooniate haldamiseks: kuvamine, loomine, muutmine, kustutamine;
+      * Loodud esialgne navigatsioon kasutades angulari ruuterit
       * Front-endi kaudu tehakse päringud Back-endile, mille kaudu uuendatakse ka seisu MySQL andmebaasis.
+      * Loodud Back-end funktsionaalsus kolooniate haldamiseks: olemasolevate kolooniate kohta info jagamine (nii ükshaaval kui ka kõiki korraga), kolooniate loomine, muutmine, kustutamine. Kolooniate alla kuuluvad tarud (OneToMany seosega) ning toimib tarude uuendamine.
+
+### Iga tiimiliikme roll ja tehtud töö
+|Nimi|Matrikkel|Roll ja tehtud töö|
+|-------------|---------|-----------------------|
+|Anto Mätas   |190518TAF|Prototüüp, fronti struktuur, ruuter ja päringud|
+|Jaanika Raik  |179129IAIB|fronti template'id ja css|
+|Christer Lohk|         |kõik backis e. api loomine: spring, mysql|
+
+### Plaan järgmiseks iteratsiooniks
+
+* Parandada ruuteri ja kolooniate halduse bugid;
+* Luua tarude haldus seadete vaatesse(front ja back)
+* Luua mesilasema haldus töö vaatesse(front ja back)
