@@ -1,0 +1,79 @@
+Kasutuslood SmartHive projekti tarvis
+
+* Kasutuslood SmartHive projekti tarvis	1
+* Üldised eeltingimused rakenduse kasutamiseks	2
+* Kolooniate haldus	3
+* KOL_1 Põhivoog: kasutuslugu koloonia lisamiseks	3
+* KOL_1.1 Alernatiivvoog: Kasutaja tühistab protsessi	3
+* KOL_2 Põhivoog: kasutuslugu koloonia muutmiseks	3
+* KOL_2.1 Alernatiivvoog: Kasutaja tühistab protsessi	3
+* KOL_3 Põhivoog: kasutuslugu koloonia kustutamiseks	3
+* Tarude haldus	4
+* TAR_1 Kasutuslugu koloonia lisamiseks	4
+* TAR_1.1 Alernatiivvoog: Kasutaja tühistab protsessi	4
+* TAR_2 Põhivoog: kasutuslugu taru info muutmiseks	4
+* TAR_2.1 Alernatiivvoog: Kasutaja tühistab protsessi	4
+* TAR_3 Põhivoog: kasutuslugu taru kustutamiseks	5
+
+
+
+Üldised eeltingimused rakenduse kasutamiseks
+Peab olema töötav internetiga ühendatud tahvelarvuti.
+
+Kolooniate haldus
+KOL_1 Põhivoog: kasutuslugu koloonia lisamiseks
+Eeltingimused:
+Üldised eeltingimused täidetud
+
+Kasutajateekond:
+Kasutaja navigeerib seadete vaatesse
+Kasutaja vajutab nupul “+koloonia”.
+Süsteem: Avaneb dialoogiaken:
+Dialoogiaknas on näha: kustutamisnupp, koloonia nime sisestusväli ja salvestamise nupp.
+Kasutaja sisestab koloonia nime. Nimi ei saa olla pikem kui 14 tähemärki.
+Kasutaja vajutab salvestamise nuppu.
+Süsteem: Frondis kontrollitakse, et nimi oleks sisestatud ja nimi oleks unikaalne. 
+Kui mõni kontroll ei läbita, siis kasutajat teavitatakse sellest.
+Kui kontrollid läbitakse, siis saadetakse andmed POST päringuga backi. Uus koloonia salvestatakse andmebaasi. Süsteem tagastab uue nimekirja kolooniatest (sealhulgas kolooni id).
+Kasutusloo lõpp
+KOL_1.1 Alernatiivvoog: Kasutaja tühistab protsessi
+Kasutuslugu jätkub pärast põhivoo sammu 4
+Kasutaja vajutab kustutamisnuppu.
+Süsteem: sisestamiskomponent kaob. Päringuid ei teostata, andmeid ei muudeta.
+Kasutusloo lõpp
+KOL_2 Põhivoog: kasutuslugu koloonia muutmiseks
+….
+KOL_2.1 Alernatiivvoog: Kasutaja tühistab protsessi
+...
+KOL_3 Põhivoog: kasutuslugu koloonia kustutamiseks
+….
+
+
+Tarude haldus
+TAR_1 Kasutuslugu koloonia lisamiseks
+Eeltingimused:
+Üldised eeltingimused täidetud
+Minimaalselt üks koloonia on lisatud
+
+Kasutajateekond:
+Kasutaja navigeerib seadete vaatesse
+Kasutaja vajutab nupul “+taru”.
+Süsteem: Avaneb dialoogiaken.
+Dialoogiaknas on näha: kustutamisnupp, numbri sisestusväli, kirjelduse sisestusväli, kolooniavalik ja salvestamise nupp.
+Dialoogiaknas on automaatselt täidetud tarunumber. Süsteem genereerib olemasolevale suurimale numbrile järgmise numbri, kuid kui numbrite vahel on lünki, pakutakse esimene kasutamata number.
+Kasutaja valib loendist koloonia. Kasutajal on võimalus muuta numbrit ja kirjeldust. Number ei saa olla suurem kui kolm numbrimärki. Kirjeldus ei saa olla pikem kui 10 tähemärki.
+Kasutaja vajutab salvestamise nuppu.
+Süsteem: Frondis kontrollitakse, et number eksisteeriks ja valitud numbrit poleks juba kasutusel. 
+Kui mõnda kontrollidest ei läbi, siis kasutajale teavitatakse sellest vastavalt.
+Kui kontrollid läbitakse, siis saadetakse andmed POST päringuga backi. Andmebaasi lisatakse ja tagastatakse täiendatud list. Visuaalselt tekib nimistusse uus taru. Nimistu on sorteeritud numberite põhjal kasvavalt.
+TAR_1.1 Alernatiivvoog: Kasutaja tühistab protsessi
+Kasutuslugu jätkub pärast põhivoo sammu 4
+Kasutaja vajutab kustutamisnuppu.
+Süsteem: sisestamiskomponent kaob. Päringuid ei teostata, andmeid ei muudeta.
+Kasutusloo lõpp
+TAR_2 Põhivoog: kasutuslugu taru info muutmiseks
+….
+TAR_2.1 Alernatiivvoog: Kasutaja tühistab protsessi
+...
+TAR_3 Põhivoog: kasutuslugu taru kustutamiseks
+….
