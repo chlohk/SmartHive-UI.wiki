@@ -68,9 +68,6 @@ Kasutuslugu jätkub pärast põhivoo sammu 4
 Kasutaja vajutab kustutamisnuppu.
 Süsteem: sisestamiskomponent kaob. Päringuid ei teostata, andmeid ei muudeta.
 Kasutusloo lõpp
-TAR_2 Põhivoog: kasutuslugu taru info muutmiseks
-….
-TAR_2.1 Alernatiivvoog: Kasutaja tühistab protsessi
-...
-TAR_3 Põhivoog: kasutuslugu taru kustutamiseks
-….
+TAR_2 Põhivoog: kasutuslugu taru info muutmiseks.
+TAR_2.1 Alernatiivvoog: Kasutaja tühistab protsessi.
+TAR_3 Põhivoog: kasutuslugu taru kustutamiseks.
