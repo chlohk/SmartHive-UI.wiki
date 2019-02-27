@@ -1,19 +1,19 @@
 Kasutuslood SmartHive projekti tarvis
 
-* Kasutuslood SmartHive projekti tarvis	1
-* Üldised eeltingimused rakenduse kasutamiseks	2
-* Kolooniate haldus	3
-* KOL_1 Põhivoog: kasutuslugu koloonia lisamiseks	3
-* KOL_1.1 Alernatiivvoog: Kasutaja tühistab protsessi	3
-* KOL_2 Põhivoog: kasutuslugu koloonia muutmiseks	3
-* KOL_2.1 Alernatiivvoog: Kasutaja tühistab protsessi	3
-* KOL_3 Põhivoog: kasutuslugu koloonia kustutamiseks	3
-* Tarude haldus	4
-* TAR_1 Kasutuslugu koloonia lisamiseks	4
-* TAR_1.1 Alernatiivvoog: Kasutaja tühistab protsessi	4
-* TAR_2 Põhivoog: kasutuslugu taru info muutmiseks	4
-* TAR_2.1 Alernatiivvoog: Kasutaja tühistab protsessi	4
-* TAR_3 Põhivoog: kasutuslugu taru kustutamiseks	5
+* Kasutuslood SmartHive projekti tarvis
+* Üldised eeltingimused rakenduse kasutamiseks
+* Kolooniate haldus	
+* KOL_1 Põhivoog: kasutuslugu koloonia lisamiseks	
+* KOL_1.1 Alernatiivvoog: Kasutaja tühistab protsessi	
+* KOL_2 Põhivoog: kasutuslugu koloonia muutmiseks	
+* KOL_2.1 Alernatiivvoog: Kasutaja tühistab protsessi	
+* KOL_3 Põhivoog: kasutuslugu koloonia kustutamiseks	
+* Tarude haldus	
+* TAR_1 Kasutuslugu koloonia lisamiseks	
+* TAR_1.1 Alernatiivvoog: Kasutaja tühistab protsessi	
+* TAR_2 Põhivoog: kasutuslugu taru info muutmiseks	
+* TAR_2.1 Alernatiivvoog: Kasutaja tühistab protsessi
+* TAR_3 Põhivoog: kasutuslugu taru kustutamiseks
 
 
 
