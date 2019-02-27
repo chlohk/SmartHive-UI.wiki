@@ -41,12 +41,9 @@ Kasutuslugu jätkub pärast põhivoo sammu 4
 Kasutaja vajutab kustutamisnuppu.
 Süsteem: sisestamiskomponent kaob. Päringuid ei teostata, andmeid ei muudeta.
 Kasutusloo lõpp
-KOL_2 Põhivoog: kasutuslugu koloonia muutmiseks
-….
-KOL_2.1 Alernatiivvoog: Kasutaja tühistab protsessi
-...
-KOL_3 Põhivoog: kasutuslugu koloonia kustutamiseks
-….
+KOL_2 Põhivoog: kasutuslugu koloonia muutmiseks.
+KOL_2.1 Alernatiivvoog: Kasutaja tühistab protsessi.
+KOL_3 Põhivoog: kasutuslugu koloonia kustutamiseks.
 
 
 Tarude haldus
