@@ -49,8 +49,8 @@ KOL_3 Põhivoog: kasutuslugu koloonia kustutamiseks.
 Tarude haldus
 TAR_1 Kasutuslugu koloonia lisamiseks
 Eeltingimused:
-Üldised eeltingimused täidetud
-Minimaalselt üks koloonia on lisatud
+Üldised eeltingimused täidetud.
+Minimaalselt üks koloonia on lisatud.
 
 Kasutajateekond:
 Kasutaja navigeerib seadete vaatesse
