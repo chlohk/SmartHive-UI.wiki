@@ -30,7 +30,7 @@ Projekti paigaldamine: https://github.com/chlohk/SmartHive-UI/blob/master/README
 |3            |Näita prototüüpi ja plaani|Angular-Spring integratsioon tehtud.|
 |4            ||Spring-DB integratsioon tehtud. 1 funktsionaalsus, mis kasutab tervet stacki.|
 |5            |Demo | Prototüüp lõpetatud. Loo detailsemad taskid nädalateks 5-10.|
-|6            |...otsustada nädalal 5...|...otsustada nädalal 5...|
+|6            |...otsustada nädalal 5...|Settings' vaade valmis. |
 |7            |...otsustada nädalal 5...|...otsustada nädalal 5...|
 |8            |...otsustada nädalal 5...|Põhifunktsionaalsus valmis. Alusta testimisega -> otsusta, mis bugid ära parandada|
 |9            |...otsustada nädala 8 pühapäeval...|Viimane päev parandada põhifunktsionaalsuse bugisid|
