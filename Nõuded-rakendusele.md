@@ -5,7 +5,7 @@
 - Hive lisamisel (POST /api/hive/{colonyId}) tagastatakse kõik kolooniad, kus {colonyId} väärtusega id-ga koloonia tarude list sisaldab päringul lisatud taru.
 - Loo uus koloonia. /api/colony/{colonyId} DELETE päringul tagastatakse kõik kolooniad, millest puudub koloonia id-ga, mille väärtus on {colonyId}.
 - Loo uus koloonia. Lisa kolooniale taru (POST /api/hive/{colonyId}). /api/colony/{colonyId} DELETE päringul tagastatakse viga. 
-- Taru atribuudi momMarked uuendamisel (PUT /hive/{hiveId}/attributes) tagastatakse kõik kolooniad nende alla kuuluvate tarudega, mis sisaldab {hiveId}-le vastavat taru koos uuendatud momMarked atribuudiga. 
+- Taru atribuudi momMarked uuendamisel (PUT /hive/{hiveId}/attributes) MARKED väärtusele tagastatakse kõik kolooniad nende alla kuuluvate tarudega, mis sisaldab {hiveId}-le vastavat taru koos uuendatud momMarked atribuudiga. 
 
 
 ## Mittefunktsionaalsed
