@@ -9,3 +9,7 @@
 
 
 ## Mittefunktsionaalsed
+
+- Kui kasutaja salvestamise ja kahe viimase päringu vahe on 1 sekund, saab süsteem sellega hakkama.
+- Ükski lähtekoodi sisaldav fail ei tohi olla suurem kui 1000 rida.
+- Frondi, backi ja andmebaasi vahel peab olema iga päev ühendus kell 6-22.
