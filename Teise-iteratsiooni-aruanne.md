@@ -25,6 +25,6 @@
 ## Plaan järgmiseks iteratsiooniks
 
 * Ühendada front, back ja baas Dockeri abil
-* Amazon
+* Amazoni ülesanne
 * Siluda, parandada viimased bugid
 * 
