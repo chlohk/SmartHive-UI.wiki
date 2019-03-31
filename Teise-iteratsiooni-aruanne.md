@@ -4,6 +4,9 @@
    * Emahaldus
       * Funktsionaalsus nii frontendi kui ka backendi poole pealt
       * Ilus paigutus ja kujundus prototüübi eeskujul
+         * Bootsrap
+         * Pildid
+         * Spinner
    * Relationid
       * Ema atribuutide ja tarude vahel
       * Tarude ja logi vahel
