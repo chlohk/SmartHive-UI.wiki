@@ -25,4 +25,6 @@
 ## Plaan järgmiseks iteratsiooniks
 
 * Docker
+* Amazon
+* Silumine
 * 
