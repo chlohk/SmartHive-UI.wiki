@@ -2,7 +2,15 @@
 
 ## Mis sai valmis
    * Emahaldus
+      * Funktsionaalsus nii frontendi kui ka backendi poole pealt
+      * Ilus paigutus ja kujundus prototüübi eeskujul
+   * Relationid
+      * Ema atribuutide ja tarude vahel
+      * Tarude ja logi vahel
+   * Spring Security (backend BasicAuth)
    * 
+
+   
 
 ## Iga tiimiliikme roll ja tehtud töö
 |Nimi|Matrikkel|Roll ja tehtud töö|
