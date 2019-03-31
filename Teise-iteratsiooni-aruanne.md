@@ -24,7 +24,7 @@
 
 ## Plaan järgmiseks iteratsiooniks
 
-* Docker
+* Ühendada front, back ja baas Dockeri abil
 * Amazon
-* Silumine
+* Siluda, parandada viimased bugid
 * 
