@@ -15,9 +15,9 @@
 ## Iga tiimiliikme roll ja tehtud töö
 |Nimi|Matrikkel|Roll ja tehtud töö|
 |-------------|---------|-----------------------|
-|Anto Mätas   |190518TAF||
-|Jaanika Raik  |179129IAIB||
-|Christer Lohk|164599YAGB||
+|Anto Mätas   |190518TAF|Emahalduse frontend kujundus ja funktsionaalsus|
+|Jaanika Raik  |179129IAIB|Emahalduse frontend kujundus|
+|Christer Lohk|164599YAGB|Backend ja baas|
 
 ## Plaan järgmiseks iteratsiooniks
 
