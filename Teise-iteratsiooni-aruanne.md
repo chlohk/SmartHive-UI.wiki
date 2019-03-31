@@ -3,7 +3,7 @@
 ## Mis sai valmis
    * Emahaldus
       * Funktsionaalsus nii frontendi kui ka backendi poole pealt
-      * Ilus paigutus ja kujundus prototüübi eeskujul
+      * Ilus paigutus ja kujundus uuendatud prototüübi eeskujul
          * Bootsrap
          * Pildid
          * Spinner
