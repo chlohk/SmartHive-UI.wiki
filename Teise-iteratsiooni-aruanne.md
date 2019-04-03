@@ -8,7 +8,7 @@
          * Bootsrap
          * Pildid
          * Spinner
-   * Unit testid
+   * Koloonia põhifunktsionaalsuste backend testid
    * Spring Security (backend BasicAuth)
   
 
