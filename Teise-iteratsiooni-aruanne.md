@@ -2,12 +2,8 @@
 
 ## Mis sai valmis
    * Täiendatud seadete vaade
+   * Spinner
    * Emahaldus
-      * Funktsionaalsus nii frontendi kui ka backendi poole pealt
-      * Ilus paigutus ja kujundus uuendatud prototüübi eeskujul
-         * Bootsrap
-         * Pildid
-         * Spinner
    * Koloonia põhifunktsionaalsuste backend testid
    * Spring Security (backend BasicAuth)
   
