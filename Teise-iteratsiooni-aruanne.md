@@ -11,7 +11,7 @@
       * Ema atribuutide ja tarude vahel
       * Tarude ja logi vahel
    * Spring Security (backend BasicAuth)
-   * 
+  
 
    
 
@@ -24,7 +24,6 @@
 
 ## Plaan järgmiseks iteratsiooniks
 
-* Ühendada front, back ja baas Dockeri abil
-* Amazoni ülesanne
-* Siluda, parandada viimased bugid
-* 
+* Pere suuruse haldusplokk luua
+* Üldkommentaaride sektsioon luua
+* Rakendus deployda live'i + panna tööle mõne tablet'iga
