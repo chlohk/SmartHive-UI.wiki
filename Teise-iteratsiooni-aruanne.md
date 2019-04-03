@@ -2,7 +2,6 @@
 
 ## Mis sai valmis
    * Täiendatud seadete vaade
-   * Spinner
    * Emahaldus
    * Koloonia põhifunktsionaalsuste backend testid
    * Spring Security (backend BasicAuth)
