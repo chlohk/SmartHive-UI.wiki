@@ -1,15 +1,14 @@
 # Teise iteratsiooni aruanne
 
 ## Mis sai valmis
+   * Täiendatud seadete vaade
    * Emahaldus
       * Funktsionaalsus nii frontendi kui ka backendi poole pealt
       * Ilus paigutus ja kujundus uuendatud prototüübi eeskujul
          * Bootsrap
          * Pildid
          * Spinner
-   * Relationid
-      * Ema atribuutide ja tarude vahel
-      * Tarude ja logi vahel
+   * Unit testid
    * Spring Security (backend BasicAuth)
   
 
