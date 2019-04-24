@@ -4,8 +4,8 @@
 - Git push-pull every time to avoid double work
 - Keep improving wiki
 - Continue assigning weekly tasks
-– Continue using whiteboard to visualize backend
-– Keep eating candies
+- Continue using whiteboard to visualize backend
+- Keep eating candies
 
 
 ## Stop Doing
