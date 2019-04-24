@@ -11,8 +11,8 @@
 ## Stop Doing
 
 - Christer will stop being late
-– Stop talking about random stuff during work hours
-– Stop swearing
+- Stop talking about random stuff during work hours
+- Stop swearing
 
 ## Start Doing
 
