@@ -1,10 +1,16 @@
 ## Mis sai valmis?
-- Backend sizeLog funktsionaalsuse jaoks.
-- Rakenduse _deploymine_ AWS-i abil.
-- Prototüüp
 
-## Iga tiimiliikme tehtud töö
+| Mis sai valmis|Kelle tehtud|
+| --------|---------|
+|Rakenduse _deploymine_ AWS-i|Christer, Anto|
+|Kolmanda iteratsiooni analüüs-prototüüp - sizeLog funktsionaalsus|Anto|
+|Backend sizeLog funktsionaalsuse jaoks|Christer|
+|Frontend tempate sizeLog funktsionaalsuse jaoks|Jaanika|
 
-…
+## Probleemid
+- Backend'i security bugid
 
-## 
+## Järelejäänud tegevused
+| Tegevus|Kelle vastutus|
+| --------|---------|
+|Font ja Back ära siduda|Anto|
