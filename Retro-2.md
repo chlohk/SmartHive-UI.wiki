@@ -16,4 +16,4 @@
 
 ## Start Doing
 
-- Start refactoring
+- Start refactoring and writing cleaner code
