@@ -13,4 +13,6 @@
 ## Järelejäänud tegevused
 | Tegevus|Kelle vastutus|
 | --------|---------|
-|Font ja Back ära siduda|Anto|
+|Font ja Back sizeLog funktsionaalsuse realiseerimiseks ära siduda|Anto|
+|sizeLog funktsionaalsuse Backendi bugide lahendamine|Christer|
+|sizeLog funktsionaalsuse Frontend vaate bugide lahendamine|Jaanika|
