@@ -10,7 +10,7 @@
 ## Tootetest
 Tehniliselt: Rakendus deployti tahvlile Lenovo Tab 4 10 Progressive Web App'ina (manifestis "display":"fullscreen").
 
-Metoodika: Rakenduses käidi läbi eeldatavad teekonnad.
+Metoodika: Rakenduses käidi läbi eeldatavad teekonnad. Rakendust näidati kasutajale.
 
 Tulemused:
 
@@ -20,6 +20,7 @@ Tulemused:
 |Kirjutades tekstiväljadele saadakse http- hoiatus, mis rikub vaadet  |Tulevikus vaja SSL'ile üle minna. Hetkel jääb nii nagu on ja lepib sellega, et refresh'ides lehe saab hoiatusest lahti|
 |Suurushalduses leitud bugi liikudes komponentide vahel  |Parandatud|
 |Suurushalduses leitud arendusvõimalus muutes eelnevate kordade andmeid  |Vaeva ja väärtuse suhe paigast ära. Ei hakka hetkel arendama|
+|Emahalduse märgistusplokis vaja funktsionaalsust lisada märkmeid, kui ka märge on ka korralik (lisaks sellele võimalusele kui märge vigane)  |Planeeritud edaspidi arendada|
 
 ## Iga tiimiliikme roll ja tehtud töö
 |Nimi|Matrikkel|Roll ja tehtud töö|
