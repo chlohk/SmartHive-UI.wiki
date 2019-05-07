@@ -1,0 +1,1 @@
+![](https://i.ibb.co/Ctv7zW7/Smart-Hive-Arhitektuur.png)
