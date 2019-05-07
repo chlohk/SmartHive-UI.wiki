@@ -1,12 +1,25 @@
-# Teise iteratsiooni aruanne
-
 ## Mis sai valmis
-   * 
-  
+   * Deploytud rakendus töötab tahvlis
+   * [Deploytud rakendus](http://smarthive-ui.s3-website.us-east-2.amazonaws.com/)
+   * Lisatud juurde pere suurusehaldus-funktsionaalsus
 
-## Mida tegime hästi?
-   * KISS
-   * igaühel on oma tehnoloogia, milles "spetsialiseeruvad"
+## Nõutud diagrammid:
+   * [Arhitektuur](https://github.com/chlohk/SmartHive-UI/wiki/Arhitektuuri-diagramm)
+   * Andmemudel
+
+## Tootetest
+Tehniliselt: Rakendus deployti tahvlile Lenovo Tab 4 10 Progressive Web App'ina (manifestis "display":"fullscreen").
+
+Metoodika: Rakenduses käidi läbi eeldatavad teekonnad.
+
+Tulemused:
+
+|Leitu|Tegevus|
+|-------------|---------|
+|Kirja suurus mitmes kohas liiga väike|Parandatud kõigil vaadetel|
+|Kirjutades tekstiväljadele saadakse http- hoiatus, mis rikub vaadet  |Tulevikus vaja SSL'ile üle minna. Hetkel jääb nii nagu on ja lepib sellega, et refresh'ides lehe saab hoiatusest lahti|
+|Suurushalduses leitud bugi liikudes komponentide vahel  |Parandatud|
+|Suurushalduses leitud arendusvõimalus muutes eelnevate kordade andmeid  |Vaeva ja väärtuse suhe paigast ära. Ei hakka hetkel arendama|
 
 ## Iga tiimiliikme roll ja tehtud töö
 |Nimi|Matrikkel|Roll ja tehtud töö|
