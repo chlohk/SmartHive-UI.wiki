@@ -1,1 +1,1 @@
-![](https://i.ibb.co/Ctv7zW7/Smart-Hive-Arhitektuur.png)
+![](https://i.imgur.com/B5T0AJq.png)
