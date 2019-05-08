@@ -5,7 +5,7 @@
 
 ## Nõutud diagrammid:
    * [Arhitektuur](https://github.com/chlohk/SmartHive-UI/wiki/Arhitektuuri-diagramm)
-   * [Objektid ja relatsioonid] (https://github.com/chlohk/SmartHive-UI/wiki/Spring-Entities-and-Relations-Diagram)
+   * [Objektid ja relatsioonid](https://github.com/chlohk/SmartHive-UI/wiki/Spring-Entities-and-Relations-Diagram)
 
 ## Tootetest
 Tehniliselt: Rakendus deployti tahvlile Lenovo Tab 4 10 Progressive Web App'ina (manifestis "display":"fullscreen").
